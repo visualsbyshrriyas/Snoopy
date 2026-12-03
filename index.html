@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@500;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>function fb(i){i.onerror=null;i.src='Snoopy/placeholder.svg'}</script>
+<script>function fb(i){i.onerror=null;i.src='./placeholder.svg'}</script>
 </head>
 <body>
 <div id="hearts"></div>
@@ -15,7 +15,7 @@
 
 <!-- WELCOME -->
 <section class="screen active" id="welcome">
-  <img class="art" src="Snoopy/snoopy-welcome.png" alt="" onerror="fb(this)">
+  <img class="art" src="./snoopy-welcome.png" alt="" onerror="fb(this)">
   <h1 id="wTitle"></h1>
   <p class="sub" id="wSub"></p>
   <button class="btn" data-go="gifts">OPEN YOUR SURPRISE</button>
@@ -23,7 +23,7 @@
 </section>
 
 <section class="screen" id="decline">
-  <img class="art" src="Snoopy/snoopy-welcome.png" alt="" onerror="fb(this)">
+  <img class="art" src="./snoopy-welcome.png" alt="" onerror="fb(this)">
   <h2>ARE YOU SURE?</h2>
   <p class="sub">It took me a while to make this...</p>
   <button class="btn" data-go="gifts">OKAY, OPEN IT</button>
@@ -35,10 +35,10 @@
   <h2 class="big">GIFTS FOR YOU!</h2>
   <p class="sub">click each to open every gift</p>
   <div class="tiles">
-    <button class="tile" data-go="g1"><span class="frame"><img src="Snoopy/welcome.png" alt="" onerror="fb(this)"></span><span class="lbl">A LITTLE GIFT</span></button>
-    <button class="tile" data-go="g2"><span class="frame"><img class="letter-tile" src="Snoopy/letter.png" alt="" onerror="fb(this)"></span><span class="lbl">A LETTER FOR YOU</span></button>
-    <button class="tile" data-go="g3"><span class="frame"><img src="Snoopy/snoopy-flowers.png" alt="" onerror="fb(this)"></span><span class="lbl">FLOWERS FOR YOU</span></button>
-    <button class="tile" data-go="g4"><span class="frame"><img src="Snoopy/snoopy-music.png" alt="" onerror="fb(this)"></span><span class="lbl">A SONG FOR YOU</span></button>
+    <button class="tile" data-go="g1"><span class="frame"><img src="./welcome.png" alt="" onerror="fb(this)"></span><span class="lbl">A LITTLE GIFT</span></button>
+    <button class="tile" data-go="g2"><span class="frame"><img class="letter-tile" src="./letter.png" alt="" onerror="fb(this)"></span><span class="lbl">A LETTER FOR YOU</span></button>
+    <button class="tile" data-go="g3"><span class="frame"><img src="./snoopy-flowers.png" alt="" onerror="fb(this)"></span><span class="lbl">FLOWERS FOR YOU</span></button>
+    <button class="tile" data-go="g4"><span class="frame"><img src="./snoopy-music.png" alt="" onerror="fb(this)"></span><span class="lbl">A SONG FOR YOU</span></button>
   </div>
   <button class="btn" id="finalBtn" data-go="final" disabled>ONE LAST SURPRISE</button>
   <p class="sub" id="progress"></p>
@@ -49,7 +49,7 @@
   <div class="card">
     <h2>A LITTLE GIFT</h2>
     <p class="sub">tap the box!</p>
-    <button class="gb" id="giftBox" aria-label="Open the gift"><img class="gift-reveal" id="giftImage" src="Snoopy/gift.png" alt="A little gift"><span class="box"></span><span class="lid"></span></button>
+    <button class="gb" id="giftBox" aria-label="Open the gift"><img class="gift-reveal" id="giftImage" src="./gift.png" alt="A little gift"><span class="box"></span><span class="lid"></span></button>
     <p class="msg" id="giftMsg"></p>
   </div>
   <button class="back" data-go="gifts">BACK TO GIFTS</button>
@@ -70,7 +70,7 @@
 <section class="screen" id="g3">
   <div class="card">
     <h2 id="flTitle"></h2>
-    <img class="art ring" src="Snoopy/snoopy-flowers.png" alt="" onerror="fb(this)">
+    <img class="art ring" src="./snoopy-flowers.png" alt="" onerror="fb(this)">
     <p class="msg" id="flMsg"></p>
     <div class="pills" id="pills"></div>
   </div>
@@ -101,7 +101,7 @@
 <!-- FINAL -->
 <section class="screen" id="final">
   <div class="card">
-    <img class="art" src="Snoopy/snoopy-final.png" alt="" onerror="fb(this)">
+    <img class="art" src="./snoopy-final.png" alt="" onerror="fb(this)">
     <h2>ONE LAST THING...</h2>
     <p class="msg" id="fMsg"></p>
     <button class="btn" id="fBtn"></button>
