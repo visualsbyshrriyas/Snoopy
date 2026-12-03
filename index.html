@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A surprise for you</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@500;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>function fb(i){i.onerror=null;i.src='images/placeholder.svg'}</script>
+</head>
+<body>
+<div id="hearts"></div>
+<main>
+
+<!-- WELCOME -->
+<section class="screen active" id="welcome">
+  <img class="art" src="images/snoopy-welcome.png" alt="" onerror="fb(this)">
+  <h1 id="wTitle"></h1>
+  <p class="sub" id="wSub"></p>
+  <button class="btn" data-go="gifts">OPEN YOUR SURPRISE</button>
+  <button class="btn ghost" data-go="decline">NOT NOW</button>
+</section>
+
+<section class="screen" id="decline">
+  <img class="art" src="images/snoopy-welcome.png" alt="" onerror="fb(this)">
+  <h2>ARE YOU SURE?</h2>
+  <p class="sub">It took me a while to make this...</p>
+  <button class="btn" data-go="gifts">OKAY, OPEN IT</button>
+  <button class="btn ghost" data-go="welcome">BACK</button>
+</section>
+
+<!-- GIFT MENU -->
+<section class="screen" id="gifts">
+  <h2 class="big">GIFTS FOR YOU!</h2>
+  <p class="sub">click each to open every gift</p>
+  <div class="tiles">
+    <button class="tile" data-go="g1"><span class="frame"><img src="images/welcome.png" alt="" onerror="fb(this)"></span><span class="lbl">A LITTLE GIFT</span></button>
+    <button class="tile" data-go="g2"><span class="frame"><img class="letter-tile" src="images/letter.png" alt="" onerror="fb(this)"></span><span class="lbl">A LETTER FOR YOU</span></button>
+    <button class="tile" data-go="g3"><span class="frame"><img src="images/snoopy-flowers.png" alt="" onerror="fb(this)"></span><span class="lbl">FLOWERS FOR YOU</span></button>
+    <button class="tile" data-go="g4"><span class="frame"><img src="images/snoopy-music.png" alt="" onerror="fb(this)"></span><span class="lbl">A SONG FOR YOU</span></button>
+  </div>
+  <button class="btn" id="finalBtn" data-go="final" disabled>ONE LAST SURPRISE</button>
+  <p class="sub" id="progress"></p>
+</section>
+
+<!-- GIFT 1 -->
+<section class="screen" id="g1">
+  <div class="card">
+    <h2>A LITTLE GIFT</h2>
+    <p class="sub">tap the box!</p>
+    <button class="gb" id="giftBox" aria-label="Open the gift"><img class="gift-reveal" id="giftImage" src="images/gift.png" alt="A little gift"><span class="box"></span><span class="lid"></span></button>
+    <p class="msg" id="giftMsg"></p>
+  </div>
+  <button class="back" data-go="gifts">BACK TO GIFTS</button>
+</section>
+
+<!-- GIFT 2 -->
+<section class="screen" id="g2">
+  <div class="card">
+    <h2>A LETTER FOR YOU</h2>
+    <p class="sub" id="envHint">tap the envelope!</p>
+    <div class="env" id="env"><span class="flap"></span></div>
+    <div class="letter" id="letter"></div>
+  </div>
+  <button class="back" data-go="gifts">BACK TO GIFTS</button>
+</section>
+
+<!-- GIFT 3 -->
+<section class="screen" id="g3">
+  <div class="card">
+    <h2 id="flTitle"></h2>
+    <img class="art ring" src="images/snoopy-flowers.png" alt="" onerror="fb(this)">
+    <p class="msg" id="flMsg"></p>
+    <div class="pills" id="pills"></div>
+  </div>
+  <div id="petals"></div>
+  <button class="back" data-go="gifts">BACK TO GIFTS</button>
+</section>
+
+<!-- GIFT 4 -->
+<section class="screen" id="g4">
+  <div class="card wide">
+    <h2>THIS SONG REMINDS ME OF YOU</h2>
+    <div class="songrow">
+      <div class="disc" id="disc"><img id="cover" alt="" onerror="fb(this)"></div>
+      <div class="lyrics" id="lyrics" aria-label="Lyrics"><div id="lyrInner"></div></div>
+    </div>
+    <p class="song"><b id="sTitle"></b><br><span id="sArtist"></span></p>
+    <div class="player">
+      <button class="play" id="playBtn" aria-label="Play or pause">&#9654;</button>
+      <input type="range" id="bar" min="0" max="100" value="0" aria-label="Song progress">
+      <span id="time">0:00</span>
+    </div>
+    <p class="small" id="audioNote"></p>
+    <p class="msg" id="sNote"></p>
+  </div>
+  <button class="back" data-go="gifts">BACK TO GIFTS</button>
+</section>
+
+<!-- FINAL -->
+<section class="screen" id="final">
+  <div class="card">
+    <img class="art" src="images/snoopy-final.png" alt="" onerror="fb(this)">
+    <h2>ONE LAST THING...</h2>
+    <p class="msg" id="fMsg"></p>
+    <button class="btn" id="fBtn"></button>
+    <p class="msg reveal" id="fConf"></p>
+  </div>
+  <button class="back" data-go="gifts">BACK TO GIFTS</button>
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
