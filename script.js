@@ -5,7 +5,7 @@ const CONFIG = {
   welcomeTitle: "Hello, Rakkshana!",
   welcomeSub: "There are a few small reasons I hope this makes you smile...",
   giftMessage: "You deserve little moments that make you smile and remind you how appreciated you are. So here’s one, wrapped up just for you.",
-  letter: "Dear Rakkshana,\n\nI wanted to leave you a small note to say that I genuinely like you, and I enjoy having you in my thoughts. There’s something lovely about simply appreciating who you are, without needing to turn that feeling into anything more.\n\nI hope life brings you plenty of happiness, peaceful days, room to grow, and the chance to chase every dream that matters to you. You deserve good things, not just on special days, but in all the ordinary ones too.\n\nThere’s nothing you need to say or give back. I just wanted you to know that someone is quietly cheering for you and hopes this note brings a little warmth to your day.\n\nTake good care of yourself,\n~Shrriyas",
+  letter: `Dear Rakkshana,\n\nI wanted to leave you a small note to say that I genuinely like you, and I enjoy having you in my thoughts. There’s something lovely about simply appreciating who you are, without needing to turn that feeling into anything more.\n\nI hope life brings you plenty of happiness, peaceful days, room to grow, and the chance to chase every dream that matters to you. You deserve good things, not just on special days, but in all the ordinary ones too.\n\nThere’s nothing you need to say or give back. I just wanted you to know that someone is quietly cheering for you and hopes this note brings a little warmth to your day.\n\nTake good care of yourself,\n~Shrriyas`,
   flowerTitle: "You deserve all the love and happiness in this world. I hope this little gesture makes you feel as special as your presence makes me feel.",
   reasons: [
     "I love the confidence you carry.",
@@ -18,8 +18,8 @@ const CONFIG = {
   song: {
     title: "her",
     artist: "JVKE",
-    file: "audio/song.mp3",        // put your mp3 here
-    cover: "images/cd.svg",
+    file: "./song.mp3",        // put your mp3 here
+    cover: "./cd.svg",
     note: "I don\u2019t know why, but every time I hear this song, it somehow reminds me of you."
   },
   /* Paste the lyrics below, one line per row.
@@ -200,7 +200,7 @@ $("#playBtn").addEventListener("click", () => {
   if (audio.paused) {
     audio.play().then(() => {
       $("#playBtn").innerHTML = "&#10074;&#10074;"; $("#disc").classList.add("spin"); $("#audioNote").textContent = "";
-    }).catch(() => { $("#audioNote").textContent = "Add your song at audio/song.mp3 to play it."; });
+    }).catch(() => { $("#audioNote").textContent = "Add your song at ./song.mp3 to play it."; });
   } else stopSong();
 });
 audio.addEventListener("timeupdate", () => {
